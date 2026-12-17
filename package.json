@@ -24,7 +24,7 @@
   },
   "devDependencies": {
     "@capacitor/android": "^8.0.0",
-    "@capacitor/assets": "^4.0.0",
+    "@capacitor/assets": "^3.0.0",
     "@capacitor/cli": "^8.0.0",
     "@capacitor/core": "^8.0.0",
     "@capacitor/ios": "^8.0.0",
@@ -38,7 +38,7 @@
     "@vitejs/plugin-react": "^5.2.0",
     "class-variance-authority": "^0.7.1",
     "clsx": "^2.1.1",
-    "electron": "^45.8.1",
+    "electron": "^38.0.0",
     "electron-builder": "^26.0.0",
     "eslint": "^9.20.0",
     "eslint-config-prettier": "^10.1.1",
